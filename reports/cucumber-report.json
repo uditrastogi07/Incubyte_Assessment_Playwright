@@ -1,0 +1,105 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "registration-login-and-balance;register-login-and-print-balance",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Register Login and Print Balance",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1388663999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User opens ParaBank",
+            "match": {
+              "location": "step-definitions\\register-login.steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3349354299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User registers new account",
+            "match": {
+              "location": "step-definitions\\register-login.steps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2425254399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "Registration should be successful",
+            "match": {
+              "location": "step-definitions\\register-login.steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 76516499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "User logs in with registered account",
+            "match": {
+              "location": "step-definitions\\register-login.steps.ts:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3296696200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "User should see account balance",
+            "match": {
+              "location": "step-definitions\\register-login.steps.ts:60"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1048347399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 908963700
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "registration-login-and-balance",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Registration Login and Balance",
+    "tags": [],
+    "uri": "features\\register-login.feature"
+  }
+]

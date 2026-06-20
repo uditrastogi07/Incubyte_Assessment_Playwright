@@ -1,0 +1,13 @@
+{
+  "name": "parabank-playwright-bdd",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.9.0",
+    "@playwright/test": "^1.61.0",
+    "multiple-cucumber-html-reporter": "^4.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
